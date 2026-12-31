@@ -1,0 +1,25 @@
+# Tested with Python 3.10, CUDA 12.4, PyTorch 2.4.1 (install torch/torchvision for your CUDA first:
+#   pip install torch==2.4.1 torchvision==0.19.1 --index-url https://download.pytorch.org/whl/cu124)
+# 3DGS trainer (shadowgs)
+gsplat==1.5.3
+tyro>=0.8
+torchmetrics>=1.4
+lpips
+imageio>=2.30
+numpy
+scipy
+trimesh>=4.0
+plyfile
+ninja            # JIT build of the fused CUDA shadow kernel
+# shadow/light predictor (shadownet.predictor)
+timm>=1.0.20     # DINOv3 backbone (vit_base_patch16_dinov3.lvd1689m)
+opencv-python
+pyarrow          # training shards
+Pillow
+# scene builders and training-data labels (datagen, shadownet)
+embreex          # trimesh's Embree ray caster
+transforms3d
+# optional
+# sapien==3.0.0    # training-data generator only (needs a Vulkan GPU)
+# mani_skill       # only to download the AI2-THOR / ReplicaCAD assets
+# transformers     # ZoeDepth priors for the DN-Splatter baseline (scripts/dn_priors.py)

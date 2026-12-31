@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.egg-info/
+shadowgs/_ext_build/
+data/
+outputs/
+checkpoints/
+assets/
+third_party/FSGS/
+.ipynb_checkpoints/
