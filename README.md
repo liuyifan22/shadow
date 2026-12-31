@@ -47,7 +47,7 @@ pip install -r requirements.txt
 
 ### Predictor checkpoint
 
-Download the predictor weights from [Hugging Face]() (395 MB) to `checkpoints/patronus_predictor.pt`
+Download the predictor weights from [Hugging Face (coming soon)]() (395 MB) to `checkpoints/patronus_predictor.pt`
 (or pass `--ckpt`, or set `$PATRONUS_PREDICTOR_CKPT`).
 
 The encoder is fine-tuned from Meta's DINOv3 ViT-B/16 weights, so the checkpoint is also subject to the
