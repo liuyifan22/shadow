@@ -1,6 +1,6 @@
 # Patronus: Lighting as Geometric Supervision for 3D Gaussian Splatting
 
-[![arXiv](https://img.shields.io/badge/arXiv-2612.47729-b31b1b.svg)](https://arxiv.org/abs/2612.47729)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.47729-b31b1b.svg)](https://arxiv.org/abs/2612.47729) [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/liuyifan22/shadow)
 
 **Paper:** [arXiv:2612.47729](https://arxiv.org/abs/2612.47729)
 
@@ -47,7 +47,7 @@ pip install -r requirements.txt
 
 ### Predictor checkpoint
 
-Download the predictor weights from [Hugging Face (coming soon)]() (395 MB) to `checkpoints/patronus_predictor.pt`
+Download the predictor weights from [Hugging Face](https://huggingface.co/liuyifan22/shadow) (395 MB) to `checkpoints/patronus_predictor.pt`
 (or pass `--ckpt`, or set `$PATRONUS_PREDICTOR_CKPT`).
 
 The encoder is fine-tuned from Meta's DINOv3 ViT-B/16 weights, so the checkpoint is also subject to the
